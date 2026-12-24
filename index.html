@@ -34,6 +34,7 @@
     background-attachment:fixed;
   }
   .wrap{width:100%;max-width:920px;margin:0 auto;padding:0 18px}
+  .station,.tl-card,.act,.result,section{scroll-margin-top:72px}
 
   /* ---------- top bar ---------- */
   .topbar{position:sticky;top:0;z-index:40;background:rgba(250,247,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -214,6 +215,8 @@
   @media (min-width:720px){
     body{font-size:17.5px}
     .hero{padding:56px 0 6px}
+    .steps{grid-template-columns:repeat(4,auto);justify-content:center}
+    .steps li{padding:6px 16px}
     .grid2{grid-template-columns:1fr 1fr}
     .tl{grid-template-columns:repeat(6,1fr);gap:6px;padding-top:6px}
     .tl::before{inset-inline-start:6%;inset-inline-end:6%;top:20px;bottom:auto;width:auto;height:2px}
